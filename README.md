@@ -1,32 +1,61 @@
-### Hi, I'm Goldi 👋
+<div align="center">
 
-B.Tech CSE (IoT & Cybersecurity) student building full-stack and AI/ML systems that actually ship — not just prototypes.
+# Hi, I'm Goldi 👋
 
-- 🔭 Currently interning at **SKH Private Limited**, building a role-based Canteen Management System
-- 🧠 Also building AI/ML systems — predictive maintenance, pharmacogenomics risk prediction, industrial safety intelligence
-- 🌱 GirlScript Summer of Code (2025 & 2026) 
-- 📄 Published research in IJACEN · presented a paper internationally in Abu Dhabi  |   Read paper ()
-- 💬 Open to Frontend / Full-Stack / AI-ML internships
-- 📫 goldigond44@gmail.com
-- portfolio-: https://portfolio-theta-rose-04xrydnqo1.vercel.app/
+### Full-Stack Developer | B.Tech CSE (IoT & Cybersecurity)
 
+I build web applications from the database to the screen.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-theta-rose-04xrydnqo1.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/goldi-k-35a019316/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:goldigond44@gmail.com)
 
-### 🛠️ Tech Stack
+**Open to Frontend, Full-Stack and AI/ML internships**
 
-**Languages:** ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-
-**Frontend:** ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white) ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-
-**Backend:** ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
-
-**Database:** ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
-
-**ML/AI:** ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/-XGBoost-blue)
+</div>
 
 ---
 
-### 🔗 Connect with me
+## 🚀 Featured Projects
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/goldi-k-35a019316/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?logo=vercel&logoColor=white)](https://portfolio-theta-rose-04xrydnqo1.vercel.app/)
+### [Stayora](https://github.com/goldigd05/Stayora): Travel Guide & Trip Budget Planner
+Explore destinations, compare costs and plan day-wise trips within a budget.
+
+- AI chat assistant, PDF download and WhatsApp sharing for itineraries
+- Email verification, CSRF protection, rate limiting and Jest integration tests
+- **Tech:** Node.js, Express, MongoDB, EJS, Bootstrap, Cloudinary, Mapbox
+
+[**Live Demo**](https://stayora-djkg.onrender.com) | [**Source Code**](https://github.com/goldigd05/Stayora)
+
+### Canteen Management System
+Internship project: digital meal requests with separate portals for employees, HR and vendors.
+
+- HR approval workflow, JWT authentication and role-based access
+- Reports with PDF and Excel export
+- **Tech:** Angular, TypeScript, Node.js, Express, MySQL, Chart.js
+
+---
+
+## 💼 Experience & Highlights
+
+- **Software Trainee Intern, SKH Private Limited** (June to July 2026)
+- **National-Level Winner**, My Bharat Budget Quest 2025
+- **Published research** in IJACEN (Aug 2025) on predictive maintenance with IoT and blockchain
+- Presented a paper internationally in **Abu Dhabi**
+- **150+** problems solved on LeetCode
+
+## 🧠 Also Exploring: AI/ML
+
+Predictive maintenance, pharmacogenomics risk prediction and industrial safety intelligence.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+[![Tech stack](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,html,css,angular,react,tailwind,bootstrap,nodejs,express,flask,fastapi,mongodb,mysql,sklearn,git,github,postman,vercel&perline=8)](https://skillicons.dev)
+
+Also: XGBoost, Pandas, NumPy, REST APIs, Jest, Render
+
+</div>
